@@ -14,7 +14,7 @@ I retrieved the [CDI residential policy counts by ZIP code](https://www.insuranc
 
 Hazard share: the percentage of a ZIP code's land in High or Very High Fire Hazard Severity Zones.
 
-Non-renewal rate: non-renewed policies divided by policies up for renewal (renewed + non-renewed). The insurer-initiated rate counts only policies the insurer chose not to renew, leaving out homeowners who switched insurers, sold, or moved, so it reflects insurers' own decisions about fire risk (noise).
+Non-renewal rate: non-renewed policies divided by policies up for renewal (renewed + non-renewed). The insurer-initiated rate counts only policies the insurer chose not to renew, leaving out homeowners who switched insurers, sold, or moved, so it reflects insurers' own decisions about fire risk.
 
 **Method**
 
